@@ -1,0 +1,358 @@
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* --- CSS Variables --- */
+:root {
+    --primary-green: #009860;
+    --dark-green: #032b1a;
+    --text-main: #334155;
+    --text-light: #64748b;
+    --bg-white: #ffffff;
+    --bg-light-blue: #e8f4f2;
+    --bg-gray: #f8fafc;
+    --border-color: #e2e8f0;
+    --font-family: 'Inter', sans-serif;
+}
+
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-main);
+    line-height: 1.5;
+    background-color: var(--bg-gray);
+    -webkit-font-smoothing: antialiased;
+}
+
+#basket {
+    font-size: 1.5rem;
+    color: var(--primary-green);
+    width: 20px;
+    height: 20px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Utility Classes --- */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.bg-white { background-color: var(--bg-white); }
+.bg-light { background-color: var(--bg-light-blue); }
+
+.section-title {
+    color: var(--dark-green);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 48px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--primary-green);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #007a4d;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--dark-green);
+    border-color: var(--border-color);
+}
+
+.btn-outline:hover {
+    border-color: var(--dark-green);
+}
+
+.btn-white {
+    background-color: var(--bg-white);
+    color: var(--dark-green);
+}
+
+.btn-white:hover {
+    background-color: var(--bg-gray);
+}
+
+/* --- Header --- */
+.header {
+    background-color: var(--bg-white);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: #334155 1px solid;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    color: var(--dark-green);
+    font-size: 1.25rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--primary-green);
+}
+
+/* --- Hero Section --- */
+.hero {
+    padding: 80px 0;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--bg-gray);
+    color: var(--text-main);
+    padding: 6px 16px;
+    border-radius: 99px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    color: var(--dark-green);
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    margin-bottom: 24px;
+}
+
+.feature-list {
+    margin-bottom: 32px;
+}
+
+.feature-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+/* .feature-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--text-main);
+    font-weight: bold;
+} */
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+/* --- Grid Layouts --- */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* --- Cards --- */
+section {
+    padding: 80px 0;
+}
+
+.card {
+    background: var(--bg-white);
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+#icon-placeholder {
+    width: 48px;
+    height: 28px;
+    background-color: var(--bg-light-blue);
+    border-radius: 8px;
+    margin: 0 auto 10px auto;
+    padding-top: 5px;
+}
+
+.card h3 {
+    color: var(--dark-green);
+    margin-bottom: 16px;
+    font-size: 1.25rem;
+}
+
+.card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+/* Categories specific cards */
+.align-top {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card-desc {
+    margin-bottom: 24px;
+}
+
+.sub-list li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.4;
+}
+
+.sub-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--text-light);
+}
+
+/* --- CTA Section --- */
+.cta-banner {
+    background-color: var(--primary-green);
+    padding: 64px 32px;
+    border-radius: 16px;
+    text-align: center;
+    color: var(--bg-white);
+}
+
+.cta-banner h2 {
+    font-size: 2.25rem;
+    margin-bottom: 16px;
+    color: var(--bg-white);
+}
+
+.cta-banner p {
+    max-width: 600px;
+    margin: 0 auto 32px auto;
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+/* --- Footer --- */
+.footer {
+    padding: 32px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide standard nav on mobile */
+    }
+    
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
